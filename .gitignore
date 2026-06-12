@@ -1,0 +1,48 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.so
+*.o
+*.a
+*.dylib
+*.so.*
+
+# Dataset outputs and checkpoints
+output/
+outputs/
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.pkl
+
+# Rendered images
+render*/ 
+results*/
+
+# Logs
+*.log
+wandb/
+tensorboard/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Submodules (should be git submodules)
+submodules/
+
+# Temp
+*.tar.gz
+*.zip
